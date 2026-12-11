@@ -1,0 +1,25 @@
+# Cand modifici ceva in folderul pack/, GitHub face singur pack.zip (corect, cu pack.mcmeta direct in zip).
+name: Construieste pack.zip
+on:
+  push:
+    branches: [main]
+    paths: ["pack/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fa zip-ul
+        run: |
+          cd pack
+          rm -f ../pack.zip
+          zip -rX ../pack.zip pack.mcmeta pack.png assets
+      - name: Salveaza pack.zip
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add pack.zip
+          git diff --cached --quiet || (git commit -m "pack.zip actualizat automat" && git push)

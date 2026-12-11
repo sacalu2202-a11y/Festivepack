@@ -1,0 +1,79 @@
+{
+  "daniel.raspuns": {
+    "sounds": [
+      {
+        "name": "festive:daniel/raspuns"
+      }
+    ]
+  },
+  "daniel.urmarire": {
+    "sounds": [
+      {
+        "name": "festive:daniel/urmarire"
+      }
+    ]
+  },
+  "daniel.ascuns": {
+    "sounds": [
+      {
+        "name": "festive:daniel/ascuns"
+      }
+    ]
+  },
+  "daniel.atac": {
+    "sounds": [
+      {
+        "name": "festive:daniel/atac"
+      }
+    ]
+  },
+  "daniel.omorat": {
+    "sounds": [
+      {
+        "name": "festive:daniel/omorat"
+      }
+    ]
+  },
+  "fanica.buna": {
+    "sounds": [
+      {
+        "name": "festive:fanica/buna"
+      }
+    ]
+  },
+  "fanica.lovitura": {
+    "sounds": [
+      {
+        "name": "festive:fanica/lovitura"
+      }
+    ]
+  },
+  "fanica.prins": {
+    "sounds": [
+      {
+        "name": "festive:fanica/prins"
+      }
+    ]
+  },
+  "fanica.ratare": {
+    "sounds": [
+      {
+        "name": "festive:fanica/ratare"
+      }
+    ]
+  },
+  "fanica.stire": {
+    "sounds": [
+      {
+        "name": "festive:fanica/stire"
+      }
+    ]
+  },
+  "fanica.omorat": {
+    "sounds": [
+      {
+        "name": "festive:fanica/omorat"
+      }
+    ]
+  }
+}
