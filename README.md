@@ -5,7 +5,7 @@ Sunete custom pentru evenimentele de pe server (Daniel băiatul vulture, Fănic�
 **Link pentru server** (în `plugins/FestivePack/config.yml`, cu `mod: link`):
 
 ```
-https://raw.githubusercontent.com/sacalu2202-a11y/festivepack/main/pack.zip
+https://raw.githubusercontent.com/sacalu2202-a11y/Festivepack/main/pack.zip
 ```
 
 ## Cum schimbi un sunet
